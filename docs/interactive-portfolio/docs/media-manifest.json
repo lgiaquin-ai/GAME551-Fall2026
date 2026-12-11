@@ -1,0 +1,490 @@
+{
+  "version": "0.3.1",
+  "verified_date_mesa": "2026-12-10",
+  "media": [
+    {
+      "path": "assets/media/room-loop.mp4",
+      "source_filename": "Interactive.mp4",
+      "duration_seconds": 58.916667,
+      "size_bytes": 5229003,
+      "sha256": "25fc962c4b177077c3fd0c91a64170cace3fe4adc3f763b42a3fe21c957ead0a",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24/1"
+        }
+      ],
+      "notes": "Approved room picture; H.264 web copy, original 1920\u00d71080 framing, audio separated.",
+      "original_size_bytes": 119749263
+    },
+    {
+      "path": "assets/media/room-loop-night.mp4",
+      "source_filename": "Full_Night_Animation_Preview.mp4",
+      "duration_seconds": 58.916667,
+      "size_bytes": 7696763,
+      "sha256": "9a77518218ed121a1e123cfce662dee037be834ddf5fd8f326525b645ebb7064",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "24/1",
+          "sample_aspect_ratio": "1:1"
+        }
+      ],
+      "notes": "Approved night preview picture copied without re-encoding. The 1,414 frame timestamps match the daytime loop. Original footage with a selective night grade, moon behind Rompa in the upper-right pane, enhanced MIX facade lights, and a short shooting star. The site loads night ambience separately."
+    },
+    {
+      "path": "assets/media/crt-short-v2.mp4",
+      "source_filename": "hf_20261208_013639_c6365c9b-883d-498b-a5b8-2bfe86ce893e.mp4",
+      "duration_seconds": 28.041667,
+      "size_bytes": 4128427,
+      "sha256": "123f34a063c92fbf0cc9592d73c7a1c2413582e5e0becddb583f670eac8b0474",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 752,
+          "height": 560,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "Replacement CRT video explicitly selected by Anthony. Original 752\u00d7560 picture and 24 fps retained in the H.264/AAC web copy. Supersedes CRT TV Short.mp4.",
+      "original_size_bytes": 21348845
+    },
+    {
+      "path": "assets/media/room-day.m4a",
+      "source_filename": "Interactive.mp4",
+      "duration_seconds": 58.944,
+      "size_bytes": 740725,
+      "sha256": "f8b35b6501b47d224cccab00a3c384920f09f5f71beb7c79565ded3a7987d318",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "AAC daytime ambience; 20 ms edge fades.",
+      "original_size_bytes": 119749263
+    },
+    {
+      "path": "assets/media/room-night.m4a",
+      "source_filename": "NightNoBirds.mp4",
+      "duration_seconds": 58.944,
+      "size_bytes": 677424,
+      "sha256": "ba27be148ee3c7bac60a1278be907eb65541a85d98564eb6b82df71e6f60d314",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "AAC night ambience with no bird sounds and 20 ms edge fades. Synchronizes with room-loop-night.mp4.",
+      "original_size_bytes": 119701971
+    },
+    {
+      "path": "assets/media/this-must-be-the-place.mp3",
+      "source_filename": "This Must Be the Place (Naive Melody) (2003 Remaster).mp3",
+      "duration_seconds": 296.150204,
+      "size_bytes": 7108368,
+      "sha256": "64c3e10fa6873ca1c659e41b9efb153f00d9702278bbb62eb5751d0c6ddf6474",
+      "streams": [
+        {
+          "codec_name": "mp3",
+          "codec_type": "audio",
+          "sample_rate": 44100,
+          "channels": 2
+        }
+      ],
+      "notes": "Complete supplied 2003 remaster. Packaged directly from the upload.",
+      "original_size_bytes": 7108368
+    },
+    {
+      "path": "assets/media/where-do-the-cars-go.mp4",
+      "source_filename": "FinalWDTCG.mp4 (supplied Dropbox link)",
+      "duration_seconds": 277.418,
+      "size_bytes": 30561338,
+      "sha256": "8dea14e00c854c3b73e06feb16a990b1e0e3dd53d408c1a0aeb8428b65273905",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 676,
+          "sample_aspect_ratio": "676:675",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "H.264/AAC conversion of the supplied 4096\u00d72160 HEVC film, scaled to 1280\u00d7676 without cropping."
+    },
+    {
+      "path": "assets/media/as-the-day-goes-by.mp4",
+      "source_filename": "ATDGB_FinalEdits.mp4 (supplied Dropbox link)",
+      "original_size_bytes": 9540381923,
+      "original_duration_seconds": 1280.666667,
+      "original_picture": {
+        "codec_name": "h264",
+        "width": 4096,
+        "height": 2214
+      },
+      "duration_seconds": 1280.677,
+      "size_bytes": 89075968,
+      "sha256": "13024d63c6a9736169698a6b3e986aad478fc878af55b92329531051cdf60461",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 854,
+          "height": 462,
+          "sample_aspect_ratio": "22528:22509",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "Full-length H.264/AAC copy with original framing preserved. A dropped source stream was repaired by recovering the final section and assembling a complete web copy; duration verified against the original."
+    },
+    {
+      "path": "assets/media/immersive-film.mp4",
+      "project": "To Age is To Transform",
+      "chapter": "film",
+      "source_filename": "Sequence-01.mp4 (installation film)",
+      "original_size_bytes": 168227325,
+      "original_duration_seconds": 68.034633,
+      "duration_seconds": 68.053,
+      "size_bytes": 25875133,
+      "sha256": "e62eca3edc76ccc388293eaec694585efeab64e3f9ecc4f0e4f8b85012aaa2d4",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "30000/1001"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "1920\u00d71080 picture and original 30000/1001 fps preserved; H.264/AAC web copy of the installation sequence. Original media style and framing retained."
+    },
+    {
+      "path": "assets/media/immersive-tape.mp4",
+      "project": "To Age is To Transform",
+      "chapter": "tape",
+      "source_filename": "Sequence-02.mp4 (installation tape)",
+      "original_size_bytes": 124783146,
+      "original_duration_seconds": 58.3583,
+      "duration_seconds": 58.368,
+      "size_bytes": 16767571,
+      "sha256": "de4358d766ab46ac37dd4d20f5a35625a9fbfe25e7f2727449d18b8bbc38db21",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "30000/1001"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "1920\u00d71080 picture and original 30000/1001 fps preserved; H.264/AAC web copy of the installation sequence. Original media style and framing retained."
+    },
+    {
+      "path": "assets/media/immersive-digital.mp4",
+      "project": "To Age is To Transform",
+      "chapter": "digital",
+      "source_filename": "Sequence-03.mp4 (installation digital)",
+      "original_size_bytes": 129133601,
+      "original_duration_seconds": 61.127733,
+      "duration_seconds": 61.141,
+      "size_bytes": 18497630,
+      "sha256": "30eb5225b518d5a282e171601035054df4b624828c7d357187d4d6fa6fdb1f5a",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "30000/1001"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "1920\u00d71080 picture and original 30000/1001 fps preserved; H.264/AAC web copy of the installation sequence. Original media style and framing retained."
+    },
+    {
+      "path": "assets/media/immersive-ai.mp4",
+      "project": "To Age is To Transform",
+      "chapter": "ai",
+      "source_filename": "Sequence-04.mp4 (installation ai)",
+      "original_size_bytes": 119324247,
+      "original_duration_seconds": 56.923542,
+      "duration_seconds": 56.938,
+      "size_bytes": 23980014,
+      "sha256": "94cdecf422c9ff889ccfd9a74642b568b4bbb5257c36dd1aa825a22efdddcdbc",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "30000/1001"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "1920\u00d71080 picture and original 30000/1001 fps preserved; H.264/AAC web copy of the installation sequence. Original media style and framing retained."
+    },
+    {
+      "path": "assets/media/as-the-day-goes-by-crt.mp4",
+      "source_filename": "as-the-day-goes-by.mp4",
+      "duration_seconds": 1280.682,
+      "size_bytes": 29656556,
+      "sha256": "089888751dadc83a17c713d67de946bbe051774d85211b6bd1b24ebfadb9d803",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 260,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "notes": "Full-length 480-pixel-wide CRT copy included in the Website ZIP.",
+      "original_size_bytes": 89075968
+    },
+    {
+      "path": "assets/media/where-do-the-cars-go-crt.mp4",
+      "source_filename": "where-do-the-cars-go.mp4",
+      "duration_seconds": 277.418,
+      "size_bytes": 7525374,
+      "sha256": "9627b6a9c09d869b98ddc414b78629bc0448344783dab31823add62cc6397948",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 254,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "sample_rate": "48000",
+          "channels": 2
+        }
+      ],
+      "notes": "Full-length 480-pixel-wide CRT copy included in the Website ZIP.",
+      "original_size_bytes": 30561338
+    },
+    {
+      "path": "assets/media/block-masher-crt.mp4",
+      "source_filename": "Block Masher.mp4",
+      "duration_seconds": 304.32,
+      "size_bytes": 5865546,
+      "sha256": "133ca82b1a3d25bd2effbe3ca2a61284e29be318f923a462ef80bb34aba5829b",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "sample_rate": "32000",
+          "channels": 2
+        }
+      ],
+      "notes": "Full-length 480-pixel-wide CRT copy included in the Website ZIP.",
+      "original_size_bytes": 128977090,
+      "original_duration_seconds": 304.291667
+    },
+    {
+      "path": "assets/media/lyadixse-crt.mp4",
+      "source_filename": "LyaDixse.mp4",
+      "duration_seconds": 898.901,
+      "size_bytes": 18061320,
+      "sha256": "f6c49c858c8a1253bc0ae305fd0ec5f3aefff5ad2e3d494d45db5bdb6bfada20",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24000/1001"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "Complete Lyadixse short. H.264/AAC copy included in the Website ZIP.",
+      "original_size_bytes": 358753157,
+      "original_duration_seconds": 898.9
+    },
+    {
+      "path": "assets/media/2nd-sight-trailer-crt.mp4",
+      "source_filename": "2NDSIGHT_TRAILER.mov",
+      "duration_seconds": 71.029363,
+      "size_bytes": 1666373,
+      "sha256": "6b83befd5bc1c93f5e9d7691497720b3f2128049e01483c748e8402d921e4a8e",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "2997/125"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "Complete supplied trailer for 2nd Sight. H.264/AAC copy included in the Website ZIP.",
+      "original_size_bytes": 52018836,
+      "original_duration_seconds": 71.028333
+    },
+    {
+      "path": "assets/media/plus-one-crt.mp4",
+      "source_filename": "Draft2.mp4",
+      "duration_seconds": 65.173,
+      "size_bytes": 2154410,
+      "sha256": "1ad85de761b1d06c36d5dc69b17c6ed40a85748ae05d9b568c6c6ecfb11ecb40",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "Complete Plus 1 video roman. H.264/AAC copy included in the Website ZIP.",
+      "original_size_bytes": 75212014,
+      "original_duration_seconds": 65.166667
+    },
+    {
+      "path": "assets/media/plus-one-reel.mp4",
+      "source_filename": "Draft2.mp4",
+      "duration_seconds": 65.173,
+      "size_bytes": 31471662,
+      "sha256": "0338b0714b4f44898c0288ad85d1796cabdd423ac26759ed3c4df7f2e6cba21f",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "sample_aspect_ratio": "1:1",
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "1080p H.264/AAC playback copy of Plus 1 for the editing monitor.",
+      "original_size_bytes": 75212014,
+      "original_duration_seconds": 65.166667
+    }
+  ],
+  "excluded_superseded_sources": [
+    "Sequence 01.mp4",
+    "Nobirds for Night Scape.mp4",
+    "CRT TV Short.mp4"
+  ],
+  "approved_night_artwork": {
+    "path": "assets/images/room-night.png",
+    "source_filename": "composite (1)(1).png",
+    "dimensions": [
+      2048,
+      1156
+    ],
+    "size_bytes": 4972557,
+    "sha256": "5e81b423739bbcedc581904e7fb14e99b4cf62f4ce33e2f44c03a80f5e62c0a3",
+    "notes": "Original approved illustration. Its night exterior supplies the window view for the night room render."
+  },
+  "project_illustration": {
+    "path": "assets/images/to-age-is-to-transform.png",
+    "project": "To Age is To Transform",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "size_bytes": 2097870,
+    "sha256": "3f130b280f994c46f81ae0ee0235c063bca09db7985c2411787ea085c41105ee",
+    "notes": "Concept illustration edited to remove the upper-left title. The four projected station labels are part of the scene."
+  }
+}

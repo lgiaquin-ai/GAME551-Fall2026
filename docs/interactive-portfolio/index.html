@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#151917">
+  <meta name="description" content="Step into Anthony Giaquinto's film studio. Discover films, cinematography and immersive design through an illustrated, animated room.">
+  <title>Louis Anthony Giaquinto Portfolio</title>
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/fonts/portfolio-fonts.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#home-view">Skip to portfolio navigation</a>
+  <p id="startup-help" class="startup-help" role="status">Opening the studio… If it stays here, choose Extract All on the ZIP, then open index.html inside the extracted interactive-portfolio folder.</p>
+  <header class="masthead">
+    <div class="masthead-identity">
+      <a class="wordmark" id="wordmark" href="./index.html">Louis Anthony Giaquinto <span>Portfolio</span></a>
+      <p class="disciplines">Cinematography <span aria-hidden="true">/</span> Film and Media Production <span aria-hidden="true">/</span> Immersive design</p>
+    </div>
+  </header>
+  <main>
+    <section class="room-frame" id="room-frame" aria-label="Anthony's interactive film studio">
+        <div class="room-camera">
+        <div class="world" id="world" data-lamp="on">
+          <img class="room-poster" src="assets/images/room-poster.jpg" alt="Anthony edits at his standing desk in a sunny film studio, with a resting boxer, a CRT television, VHS tapes and film equipment." fetchpriority="high">
+          <video id="room-video" class="room-video" muted autoplay loop playsinline preload="auto" poster="assets/images/room-poster.jpg" aria-label="Animated studio: Anthony edits while Wampa explores and the boxer rests"><source src="assets/media/room-loop.mp4" type="video/mp4"></video>
+          <video id="room-night-video" class="room-video room-night-video" muted loop playsinline preload="none" src="assets/media/room-loop-night.mp4" aria-label="Animated studio at night. Anthony edits while Wampa explores and the boxer rests." aria-hidden="true"></video>
+          <div class="film-strip-wall" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div id="crt-glass" class="crt-glass">
+            <div id="crt-surface" class="crt-surface idle">
+              <video id="crt-video" muted autoplay loop playsinline preload="metadata" src="assets/media/crt-short-v2.mp4" aria-label="Vintage black-and-white sailing cartoon"></video>
+              <div class="crt-reflection" aria-hidden="true"></div>
+              <div class="crt-scanlines" aria-hidden="true"></div>
+              <div class="crt-message" id="crt-message" hidden><span id="crt-message-title"></span><strong id="crt-message-status"></strong></div>
+            </div>
+            <svg class="crt-glass-edge" viewBox="0 0 1920 1080" aria-hidden="true" focusable="false">
+              <path id="crt-glass-edge" fill="none"/>
+            </svg>
+          </div>
+          <div id="tape-stack" class="tape-stack" aria-label="Ten individually selectable VHS tapes"></div>
+          <div id="desk-clock" class="desk-clock"><time id="desk-digits" aria-label="Current time in Mesa, Arizona">—</time></div>
+          <svg class="lamp-spill" viewBox="424 425 252 205" aria-hidden="true">
+            <defs>
+              <radialGradient id="lamp-desk-spill">
+                <stop stop-color="var(--lamp-desk-tint)" stop-opacity=".96"/>
+                <stop offset=".5" stop-color="var(--lamp-desk-tint)" stop-opacity=".8"/>
+                <stop offset="1" stop-color="var(--lamp-desk-tint)" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="lamp-trim-spill">
+                <stop stop-color="var(--lamp-trim-tint)" stop-opacity=".95"/>
+                <stop offset=".48" stop-color="var(--lamp-trim-tint)" stop-opacity=".74"/>
+                <stop offset="1" stop-color="var(--lamp-trim-tint)" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="lamp-shade-spill">
+                <stop stop-color="var(--lamp-shade-tint)" stop-opacity=".98"/>
+                <stop offset=".54" stop-color="var(--lamp-shade-tint)" stop-opacity=".85"/>
+                <stop offset="1" stop-color="var(--lamp-shade-tint)" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+            <ellipse cx="554" cy="578" rx="115" ry="40" transform="rotate(8 554 578)" fill="url(#lamp-desk-spill)"/>
+            <ellipse cx="552" cy="504" rx="53" ry="60" fill="url(#lamp-trim-spill)"/>
+            <ellipse cx="566" cy="467" rx="43" ry="29" transform="rotate(-10 566 467)" fill="url(#lamp-shade-spill)"/>
+          </svg>
+          <svg class="prop-layer" viewBox="0 0 1920 1080" aria-hidden="true">
+            <defs>
+              <radialGradient id="record-edge">
+                <stop offset=".93" stop-color="white"/>
+                <stop offset="1" stop-color="black"/>
+              </radialGradient>
+              <mask id="record-mask" maskUnits="userSpaceOnUse" x="1570" y="640" width="240" height="95">
+                <circle id="record-rim" r="1" fill="url(#record-edge)"/>
+                <path id="tonearm-path" fill="black"/>
+              </mask>
+            </defs>
+            <g id="record-overlay" mask="url(#record-mask)" opacity="0">
+              <g id="record-sprite">
+                <g class="record-rotation" id="record-rotation">
+                  <image href="assets/images/vinyl.png" x="-622" y="-626" width="1254" height="1254"/>
+                </g>
+              </g>
+            </g>
+          </svg>
+          <div id="hotspots" class="hotspots"></div>
+        </div>
+          <section id="daylight-panel" class="daylight-panel" aria-labelledby="daylight-title" hidden>
+            <div class="daylight-header">
+              <div>
+                <h2 id="daylight-title">Outside the window</h2>
+                <p>Mesa, AZ <span aria-hidden="true">·</span> <span id="daylight-period"></span></p>
+              </div>
+              <button type="button" id="close-daylight" class="icon-button" aria-label="Close window information">×</button>
+            </div>
+            <dl class="daylight-times">
+              <div><dt>Mesa time</dt><dd><time id="mesa-local-time">—</time></dd></div>
+              <div><dt>Sunrise</dt><dd><time id="mesa-sunrise">—</time></dd></div>
+              <div><dt>Sunset</dt><dd><time id="mesa-sunset">—</time></dd></div>
+            </dl>
+          </section>
+        </div>
+        <nav class="portfolio-nav" aria-label="Portfolio navigation">
+          <button type="button" id="home-view" data-view="home" aria-current="page" aria-pressed="false" aria-label="Home · Enter fullscreen">Home</button>
+          <button type="button" data-view="work" aria-haspopup="dialog" aria-controls="filmography-dialog">Work</button>
+          <button type="button" data-view="about" aria-haspopup="dialog" aria-controls="about-dialog">About</button>
+          <button type="button" data-view="contact" aria-haspopup="dialog" aria-controls="contact-dialog">Contact</button>
+        </nav>
+        <div class="hover-label" id="hover-label" hidden></div>
+        <div class="room-toast" id="room-toast" role="status" aria-live="polite" hidden></div>
+        <button id="media-retry" class="media-retry" hidden>Play the room animation</button>
+      <details class="room-controls">
+        <summary>Controls</summary>
+        <div class="control-desk">
+          <div class="desk-actions">
+            <button id="hints-button" class="tool-button" aria-pressed="false">Show hotspots</button>
+            <button id="sound-button" class="tool-button" aria-pressed="true">Room sound on</button>
+            <label class="volume-control">Room volume<input id="room-volume" type="range" min="0" max="100" value="50"></label>
+          </div>
+        </div>
+      </details>
+      <p id="turntable-status" class="sr-only" role="status"></p>
+      <section id="screening-dock" class="screening-dock" aria-label="CRT playback controls" hidden>
+        <div class="screening-header">
+          <div>
+            <span class="eyebrow">NOW ON THE CRT</span>
+            <strong id="screening-title">Sailing beyond the storm</strong>
+            <p id="screening-logline" class="screening-logline" hidden></p>
+            <span id="screening-status" role="status"></span>
+          </div>
+          <button id="close-screening" class="icon-button" aria-label="Close CRT controls">×</button>
+        </div>
+        <div class="screening-actions">
+          <button id="crt-play" class="tool-button">Pause</button>
+          <span id="crt-time">0:00</span>
+          <button id="back-cartoon" class="tool-button">Back to cartoon</button>
+        </div>
+        <div class="screening-actions">
+          <button id="crt-sound" class="tool-button">Listen to the TV</button>
+          <label class="volume-control">TV volume<input id="crt-volume" type="range" min="0" max="100" value="100"></label>
+        </div>
+      </section>
+    </section>
+  </main>
+  <dialog id="films-dialog" class="panel-dialog"><div class="dialog-top"><span class="eyebrow">THE VHS CABINET</span><button class="close-dialog" aria-label="Close film library">×</button></div><h2>Pick a tape.</h2><p class="dialog-intro">Your selection plays in the television.</p><button class="feature-link" id="watch-cartoon"><span>Sailing beyond the storm</span><small>The television's original cartoon · 28 seconds</small></button><div id="film-list" class="film-list"></div></dialog>
+  <dialog id="filmography-dialog" class="paper-dialog" aria-labelledby="filmography-title">
+    <div class="paper-sheet">
+      <div class="dialog-top"><span class="eyebrow">LOUIS ANTHONY GIAQUINTO</span><button type="button" class="close-dialog back-to-home" autofocus>← Back to room</button></div>
+      <h2 id="filmography-title">Filmography</h2>
+      <ul id="filmography-list" class="filmography-list" role="list"></ul>
+      <a class="paper-link" href="https://www.imdb.com/name/nm10710078/" target="_blank" rel="noopener noreferrer">View full credits on IMDb</a>
+    </div>
+  </dialog>
+  <dialog id="about-dialog" class="panel-dialog about-dialog" aria-labelledby="about-title">
+    <div class="dialog-top"><button type="button" class="close-dialog back-to-home" autofocus>← Back to room</button></div>
+    <h2 id="about-title">Louis Anthony Giaquinto</h2>
+    <p class="about-lead">A film techie, an entertainment engineer, and a transdisciplinary creative.</p>
+    <div class="about-bio">
+      <p>I began my film journey at the age of 10 in the wilds of the Sonoran Desert. My love for movies grew in the local video rental store aisles and the Harkins Movie Theater seats. Some of my greatest childhood memories are huddling around the TV with family and plopping in a VHS tape.</p>
+      <p>Now as a filmmaker and a multi-media creator, I diligently work to create the best possible production, whether that be a film, television show, immersive design project, commercial or event. I've worked on thousands of sets from Disney Ranch, Culver Studios, Universal Sound Stages, Multimedia Immersive Experience Center and numerous on-site locations for movies and television shows. I got my start in assistant directing and producing, and today I move between directing, cinematography, camera assisting, and lighting while exploring new technical workflows.</p>
+      <p>My passion for filmmaking motivates me to put in the hours, stay up to date on recent movies, learn the tech, follow the trades, study the classics, read novels, write reviews and research the latest industry trends. I love intertwining my tech mind with my creative side to create the best possible projects as I continue to hone my craft.</p>
+    </div>
+    <a id="about-email" class="about-email"></a>
+  </dialog>
+  <dialog id="contact-dialog" class="panel-dialog contact-dialog" aria-labelledby="contact-title">
+    <div class="dialog-top"><button type="button" class="close-dialog back-to-home" autofocus>← Back to room</button></div>
+    <h2 id="contact-title">Contact</h2>
+    <div id="contact-links" class="contact-links"></div>
+  </dialog>
+  <dialog id="resume-dialog" class="paper-dialog resume-dialog" aria-labelledby="resume-title">
+    <div class="dialog-top resume-toolbar">
+      <h2 id="resume-title">Résumé</h2>
+      <button type="button" class="close-dialog back-to-home" autofocus>← Back to contact</button>
+    </div>
+    <div class="resume-pages" aria-hidden="true">
+      <img src="assets/documents/resume-page-1.webp" width="1530" height="1980" alt="" loading="lazy" decoding="async">
+      <img src="assets/documents/resume-page-2.webp" width="1530" height="1980" alt="" loading="lazy" decoding="async">
+    </div>
+    <div class="sr-only">
+      <p>Louis Giaquinto</p>
+      <address>
+        (480) 209-4437<br>
+        lgiaquin@asu.edu
+      </address>
+
+      <section aria-labelledby="resume-experience">
+        <h3 id="resume-experience">Professional Experience</h3>
+        <article>
+          <div>
+            <h4>Equipment Operations Coordinator</h4>
+            <span>2024-Current</span>
+          </div>
+          <p>Sidney Poitier New American Film School · Mesa, AZ</p>
+          <ul>
+            <li>Maintains the upkeep of video production equipment, including cost estimates for repairs, losses, and oversees equipment inventory and check-out</li>
+            <li>Coordinates activities and coached approximately 26 student worker staff over 3 years.</li>
+            <li>Planned and created work methods, work procedures, workflow, and standards for quantity and quality of work in the equipment operations AZ guide, available upon request.</li>
+            <li>Works with faculty to assess needs for technical equipment and production feasibility.</li>
+            <li>Stays abreast of new technology and current trends applicable to equipment technology.</li>
+            <li>Serves as a liaison to outside vendors and information technology support to stay up to date on software trends and technologies.</li>
+            <li>Oversees and performs safety checks in technical spaces at the MIX Center including sound stages, post-production facilities, and equipment rooms.</li>
+          </ul>
+        </article>
+        <article>
+          <div>
+            <h4>Instructional Professional</h4>
+            <span>2024-Current</span>
+          </div>
+          <p>Sidney Poitier New American Film School · Mesa, AZ</p>
+          <ul>
+            <li>Teaching film production to 191 undergraduate students across 3 courses: FMP 245, FMP380 and FMP 345</li>
+          </ul>
+        </article>
+        <article>
+          <div>
+            <h4>Events Coordinator Sr</h4>
+            <span>2023-2024</span>
+          </div>
+          <p>ASU Media Immersive eXperience Center · Mesa, AZ</p>
+          <ul>
+            <li>Creation of an event guide that includes the event pipeline, event standards, invoicing procedures, FUA workflow, MIX policy, and a MIX tech FAQ.</li>
+            <li>Coordinated and managed schedules and staffing needs for A/V crew and student workers for events.</li>
+            <li>Communicating effectively with faculty, community, artists, third-party clients, the city of Mesa government, and residents to coordinate and determine event needs and feasibility.</li>
+            <li>Experience with MIX A/V tech, including Christie Projection System and Meta Quest 3s.</li>
+          </ul>
+        </article>
+        <article>
+          <div>
+            <h4>Independent Filmmaker</h4>
+            <span>2019-Current</span>
+          </div>
+          <p>From Studios &amp; Contract Work · Phoenix, AZ &amp; Los Angeles, CA</p>
+          <ul>
+            <li>Crew experience in all departments, including AD, G&amp;E, Camera, Post-Production, &amp; Data Management.</li>
+            <li>Created pre-production, production, and post-production workflows.</li>
+            <li>Contacted and created gear inventory lists for rental houses (tested gear when picking up), prop warehouses, costume warehouses, insurance companies, and talent agencies.</li>
+            <li>Avid Artist I/O Device playback experience</li>
+          </ul>
+          <p><strong>Projects</strong> · <em>2nd Sight, As the Day Goes By, Living Out Loud, This is E-Sports, Guitar Hunters, Life of a Sanganurain, Corner, Lyadixse, 50 Nic, Face Value, The Squeeze, Becoming Roger Benny, Eyelet, Toxic, Alien(short film), ASU Lockdown Drill Safety Video, y la jornada de la vida.</em></p>
+        </article>
+        <article>
+          <div>
+            <h4>Union Studio Filmmaker- AD Department</h4>
+            <span>2020-2023</span>
+          </div>
+          <p>Feature Films, Television Shows · Los Angeles, CA</p>
+          <ul>
+            <li><em>Unstoppable</em> Amazon Studios Feature Film: hired on AZ filming unit as an additional, coordinated efficient flow of crew and cast while filming at South Mountain, Gammage, ASU Track and Field, and ASU Hall of Fame, and assisting with the lay of the land setup and teardown</li>
+            <li><em>Hunters S2</em> Amazon Studios Television Show: under high pressure kept us on schedule, ensured talent satisfaction, Wardrobe, HMU, and Sound Department preparation, relayed information between departments, and cued Al Pacino</li>
+            <li><em>To Leslie</em> Oscar-nominated feature film: supported the production team, signed off on W-2s, I-9’s, and vouchers, managed background actors scheduling and the holding areas</li>
+            <li><em>A.P. Bio S4 &amp; American Horror Stories S1</em>: scheduled and logistically managed shoot, locked down locations, echoed on set, and helped with general assistance</li>
+          </ul>
+        </article>
+        <article>
+          <div>
+            <h4>Camera Assistant</h4>
+            <span>February 2021</span>
+          </div>
+          <p>Amazon Warehouse Demonstration at Top Pup Media · Oakley, California</p>
+          <ul>
+            <li>Camera assisted in commercial IPO of Ingress &amp; Egress in lens swaps, focus pulling, driving shots, drone operation, and spotting</li>
+            <li>Drove for gear pickups and drops off</li>
+          </ul>
+        </article>
+        <article>
+          <div>
+            <h4>Event Production Assistant</h4>
+            <span>January 2023- March 2023</span>
+          </div>
+          <p>Roc Nation</p>
+          <ul>
+            <li>Inventoried gear: checking off that gear is accounted for, labeled, and operational</li>
+          </ul>
+        </article>
+      </section>
+
+      <section aria-labelledby="resume-education">
+        <h3 id="resume-education">Education</h3>
+        <article>
+          <div>
+            <h4>Bachelor of Arts in Film &amp; Media Production</h4>
+            <span>December 2019</span>
+          </div>
+          <p>Herberger School of Film, Dance and Theatre, Arizona State University, Tempe AZ · GPA 3.9</p>
+        </article>
+        <article>
+          <div>
+            <h4>Bachelor of Science in Business Management</h4>
+            <span>December 2019</span>
+          </div>
+          <p>W.P. Carey School of Business, Arizona State University, Tempe AZ · GPA 3.9</p>
+        </article>
+        <article>
+          <div>
+            <h4>Lifelong Learner Non-Degree Seeking Graduate Student</h4>
+            <span>August 2024-Current</span>
+          </div>
+          <p>Herberger Institute for Design and the Arts, Arizona State University, Tempe AZ · GPA 4.0</p>
+        </article>
+      </section>
+
+      <section aria-labelledby="resume-organizations">
+        <h3 id="resume-organizations">Organizations/Clubs</h3>
+        <ul role="list">
+          <li><span><strong>Hollywood Invades Tempe</strong> · President &amp; Treasurer</span><span>August 2016-Spring 2020</span></li>
+          <li><span><strong>Maroon &amp; Gold Entertainment</strong> · President</span><span>January 2017-December 2019</span></li>
+          <li><span><strong>Arizona State Film Association</strong> · Secretary</span><span>August 2017-December 2019</span></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="resume-awards">
+        <h3 id="resume-awards">Awards/Honors</h3>
+        <ul role="list">
+          <li><span>Show Low Film Festival Top Ten (for Virtual Production Short Film)</span><span>October 2025</span></li>
+          <li><span>Best Student Short Film in Los Angeles International Film Festival</span><span>January 2021</span></li>
+          <li><span>Official Selection of the Phoenix Film Festival</span><span>August 2021 &amp; April 2024</span></li>
+          <li><span>ASU Academic Achievement Scholarship &amp; University Grant</span><span>2016-2019</span></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="resume-skills">
+        <h3 id="resume-skills">Technical Skills</h3>
+        <ul>
+          <li>Disguise D3 Render Stream</li>
+          <li>Video Plates for Virtual Production</li>
+          <li>Virtual Production Car Driving Scenes</li>
+          <li>360 Video and Drone Operation</li>
+          <li>Dante A/V`</li>
+          <li>ARRI, Sony, Canon, RED, Blackmagic cameras</li>
+          <li>Stype Red Spy Camera Tracking</li>
+          <li>Timecode Generation Sync</li>
+          <li>Davinci Resolve</li>
+          <li>Adobe Creative Suite</li>
+          <li>Blender</li>
+          <li>Avid Media Composer (Basics).</li>
+        </ul>
+      </section>
+      <p><em>References available upon request.</em></p>
+    </div>
+  </dialog>
+  <dialog id="reel-dialog" class="panel-dialog wide-dialog" aria-labelledby="reel-title">
+    <div class="dialog-top"><span class="eyebrow">CINEMATOGRAPHY</span><button class="close-dialog" aria-label="Close reel">×</button></div>
+    <h2 id="reel-title">Cinematography reel</h2>
+    <p id="reel-intro" class="dialog-intro" hidden></p>
+    <p id="reel-status" class="dialog-intro" role="status">Coming soon.</p>
+    <video id="reel-video" controls playsinline muted preload="none" aria-labelledby="reel-title" hidden></video>
+    <button class="feature-link" id="reel-films">Explore the films</button>
+  </dialog>
+  <dialog id="immersive-dialog" class="panel-dialog wide-dialog" aria-labelledby="immersive-title">
+    <div class="dialog-top"><span class="eyebrow">BEYOND THE SCREEN</span><button type="button" class="close-dialog" aria-label="Close immersive projects" autofocus>×</button></div>
+    <h2 id="immersive-title">Immersive Design Projects</h2>
+    <nav id="immersive-pagination" class="project-pagination" aria-label="Immersive project pages" hidden>
+      <button type="button" id="immersive-previous" class="tool-button" aria-controls="immersive-projects" disabled>← Previous</button>
+      <button type="button" id="immersive-next" class="tool-button" aria-controls="immersive-projects">Next →</button>
+    </nav>
+    <div id="immersive-projects"></div>
+    <p id="immersive-page-status" class="sr-only" role="status"></p>
+  </dialog>
+  <dialog id="gallery-dialog" class="gallery-dialog"><div class="dialog-top"><span class="eyebrow">ON SET / PHOTO GALLERY</span><button class="close-dialog" aria-label="Close gallery">×</button></div><h2>Behind the frame.</h2><div class="film-gallery" id="film-gallery"><div class="perforations" aria-hidden="true"></div><div class="gallery-image-wrap"><img id="gallery-image" alt="" hidden><div class="gallery-empty" id="gallery-empty"><span>SET PHOTOGRAPHY</span><p>Gallery coming soon.</p></div></div><div class="perforations" aria-hidden="true"></div></div><div class="gallery-controls"><button id="gallery-previous" class="tool-button">Previous</button><p id="gallery-caption" role="status">Set photographs</p><button id="gallery-next" class="tool-button">Next</button></div></dialog>
+  <audio id="room-audio" loop preload="metadata" src="assets/media/room-day.m4a"></audio>
+  <audio id="turntable-audio" preload="none" hidden></audio>
+  <noscript><p class="noscript-message">The studio artwork is visible above. Enable JavaScript for the interactive objects, or <a href="https://www.imdb.com/name/nm10710078/">visit Anthony's IMDb profile</a>.</p></noscript>
+  <script src="boot.js" defer></script>
+</body>
+</html>

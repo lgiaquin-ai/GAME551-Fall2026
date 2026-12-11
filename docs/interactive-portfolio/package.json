@@ -1,0 +1,9 @@
+{
+  "name": "anthony-film-studio-portfolio",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "Anthony Giaquinto's illustrated interactive film studio portfolio",
+  "scripts": { "dev": "node serve.mjs", "build:portable": "node build-portable.mjs", "test": "node --test tests/*.test.mjs" },
+  "engines": { "node": ">=20" }
+}
