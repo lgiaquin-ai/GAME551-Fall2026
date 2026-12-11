@@ -8,7 +8,7 @@ An illustrated studio is the navigation for this portfolio. Visitors explore Ant
 2. Open the extracted **interactive-portfolio** folder.
 3. Double-click **index.html**. Keep the scripts and assets folder beside it.
 
-The Website ZIP contains the room, gallery, résumé, the 1080p **Plus 1** video roman, and the six available CRT screenings. To assemble the complete portfolio from the smaller ZIPs, choose the same extraction destination for all four. The additional ZIPs provide the larger film copies and the installation videos.
+This ZIP contains the complete portfolio, including the room animation, gallery, résumé, the 1080p **Plus 1** video roman, all seven CRT screenings, and the four installation videos.
 
 The included portable runtime supports direct file opening in a desktop browser. A public website address requires deployment. The included media and Mesa day and night transitions work offline.
 
@@ -58,6 +58,8 @@ Edit **content.js**. Each VHS entry has a unique `id` and a `title`. Set `loglin
 The **Where Do the Cars Go** description opens with “Entirely shot on a volume.” The film has a 480-pixel-wide CRT copy and a 1280 × 676 H.264/AAC copy. The **BLOCKMASHER Early AI Project** tape plays the full 5-minute, 4-second **Block Masher** from a local H.264/AAC CRT copy.
 
 **Plus 1** occupies the former Home Video tape slot. The video roman blends film, tape, digital footage, and AI to bring together culture, technology, community, and the arts on the streets of Mesa.
+
+The **Updating...** tape plays the 25-second Strata short from the included MP4. The CRT description introduces the short and explains how Strata was used to make it.
 
 Set `reel`, `reelTitle`, and the optional `reelIntro` to update the video and its introduction on the editing monitor. Add gallery images to **assets/images/gallery** and list their relative paths and alternative text in `photographs`. An immersive project can use a single `videoSrc` or a `chapters` array for several videos in one project.
 

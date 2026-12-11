@@ -1,6 +1,6 @@
 {
   "version": "0.3.1",
-  "verified_date_mesa": "2026-12-10",
+  "verified_date_mesa": "2026-12-11",
   "media": [
     {
       "path": "assets/media/room-loop.mp4",
@@ -458,6 +458,30 @@
       "notes": "1080p H.264/AAC playback copy of Plus 1 for the editing monitor.",
       "original_size_bytes": 75212014,
       "original_duration_seconds": 65.166667
+    },
+    {
+      "path": "assets/media/updating.mp4",
+      "source_filename": "strata-short.mp4",
+      "duration_seconds": 25,
+      "size_bytes": 2041726,
+      "sha256": "2d69a195e7d5dbd72b10e233df410feac983e9247d6857d4ce72ba6a9f358521",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "24/1"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "sample_rate": "48000",
+          "channels": 2,
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "notes": "Complete Strata short. The Updating... tape plays this file in the CRT. The AAC track is silent."
     }
   ],
   "excluded_superseded_sources": [

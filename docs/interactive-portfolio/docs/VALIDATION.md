@@ -1,5 +1,7 @@
 # Validation — integrated preview v0.3.1
 
+On December 11, 2026, live Chrome checks opened **Updating...** from its tape on a desktop HTTP preview, a 390 × 844 HTTP preview, and a direct HTML open. The description opened with the runtime and a sentence explaining Strata. The 25-second local MP4 played in the CRT, paused the room ambience during the screening, and returned to the cartoon at the end. All ten automated tests passed.
+
 Updated December 10, 2026. The interaction and layout updates were checked with automated tests, simulated UI events and scene-coordinate comparisons. The browser observations below are from a previous Chrome check, which included a 390 × 844 embedded mobile viewport.
 
 ## Automated checks

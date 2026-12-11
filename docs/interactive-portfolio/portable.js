@@ -66,7 +66,12 @@ const portfolio = {
       logline: 'A video roman of the streets of Mesa. It blends film, tape, digital footage, and AI to bring together culture, technology, community, and the arts.',
       videoSrc: 'assets/media/plus-one-crt.mp4'
     },
-    { id: 'updating', title: 'Updating...', videoSrc: null },
+    {
+      id: 'updating',
+      title: 'Updating...',
+      logline: 'Updating is a 25-second animated short made entirely with web development code in Strata. Strata is a browser-based 3D editor that lets you use code to build scenes, animate objects, and control cameras. A small robot gets off the night bus and rides a scooter to Mesa’s MIX Center. It pulls a cable from the building, plugs it into its chest, and lights up the marquee with a familiar message.',
+      videoSrc: 'assets/media/updating.mp4'
+    },
     { id: 'coming-soon', title: 'Coming Soon', videoSrc: null },
     { id: 'blank-tape', title: '', accessibleTitle: 'Blank tape', videoSrc: null }
   ],

@@ -1,6 +1,6 @@
 # Media inventory
 
-Updated December 10, 2026. The project archive includes the following media files.
+Updated December 11, 2026. The project archive includes the following media files.
 
 | Web file | Approved source | Picture / audio | Duration | Bytes |
 | --- | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Updated December 10, 2026. The project archive includes the following media file
 | 2nd-sight-trailer-crt.mp4 | 2NDSIGHT_TRAILER.mov (supplied trailer) | H264 480 × 270 + AAC | 71.029 s | 1,666,373 |
 | plus-one-crt.mp4 | Draft2.mp4 (supplied Dropbox link) | H264 480 × 270 + AAC | 65.173 s | 2,154,410 |
 | plus-one-reel.mp4 | Draft2.mp4 (supplied Dropbox link) | H264 1920 × 1080 + AAC | 65.173 s | 31,471,662 |
+| updating.mp4 | strata-short.mp4 (completed Strata short) | H264 1280 × 720 + silent AAC | 25.000 s | 2,041,726 |
 | immersive-film.mp4 | Sequence-01.mp4 (installation film) | H264 1920 × 1080 + AAC | 68.053 s | 25,875,133 |
 | immersive-tape.mp4 | Sequence-02.mp4 (installation tape) | H264 1920 × 1080 + AAC | 58.368 s | 16,767,571 |
 | immersive-digital.mp4 | Sequence-03.mp4 (installation digital) | H264 1920 × 1080 + AAC | 61.141 s | 18,497,630 |
@@ -27,6 +28,8 @@ Updated December 10, 2026. The project archive includes the following media file
 The two room renders and their ambience tracks share a playback position. The CRT cartoon loops independently until a visitor selects a tape. The 752 × 560 cartoon fills the curved glass with slight cropping at the perimeter. Soft shading and glass reflections sit over the image. Selecting a VHS film fits the whole frame inside the glass.
 
 The CRT preserves the source framing and color. Scratchy monochrome styling applies to the idle cartoon. The Website ZIP includes six 480-pixel-wide CRT copies, including the complete trailer for 2nd Sight. When a larger copy is available, the player tries the compact copy first.
+
+**Updating...** plays the complete 720p Strata export directly from the archive.
 
 The included copy of Where Do the Cars Go is about 30.6 MB, encoded as H.264/AAC for playback in the CRT. The supplied 4K HEVC file was about 1.46 GB.
 
